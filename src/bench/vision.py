@@ -38,8 +38,15 @@ def score_renders(
         messages=[{"role": "user", "content": content}],
     )
 
-    raw = response.content[0].text
-    parsed = json.loads(raw)
+    raw = response.content[0].text.strip()
+    # strip markdown code fences if present
+    if raw.startswith("```"):
+        raw = raw.split("\n", 1)[-1]
+        raw = raw.rsplit("```", 1)[0].strip()
+    try:
+        parsed = json.loads(raw)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"claude returned non-JSON response: {raw!r}") from e
     return VisionResult(
         semantic_score=int(parsed["semantic_score"]),
         detail_score=int(parsed["detail_score"]),
