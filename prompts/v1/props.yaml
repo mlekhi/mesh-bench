@@ -1,0 +1,185 @@
+version: "1"
+category: prop
+prompts:
+  # --- easy ---
+  - id: prop-001
+    prompt: "a smooth wooden cube"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 5000, has_uvs: true}
+    tags: [geometric, simple]
+
+  - id: prop-002
+    prompt: "a red clay pot with a round belly"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 8000, has_uvs: true}
+    tags: [organic, simple]
+
+  - id: prop-003
+    prompt: "a glass bottle with a narrow neck"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 6000, has_uvs: true}
+    tags: [geometric, transparent]
+
+  - id: prop-004
+    prompt: "a flat wooden table with four legs"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 10000, has_uvs: true}
+    tags: [furniture, simple]
+
+  - id: prop-005
+    prompt: "a stone brick"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 2000, has_uvs: true}
+    tags: [geometric, simple]
+
+  - id: prop-006
+    prompt: "a metal tin can"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 4000, has_uvs: true}
+    tags: [geometric, metal]
+
+  - id: prop-007
+    prompt: "a white ceramic mug with a handle"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 8000, has_uvs: true}
+    tags: [organic, ceramic]
+
+  - id: prop-008
+    prompt: "a wooden cutting board, rectangular"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 4000, has_uvs: true}
+    tags: [geometric, wood]
+
+  - id: prop-009
+    prompt: "a simple plastic chair"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 12000, has_uvs: true}
+    tags: [furniture, plastic]
+
+  - id: prop-010
+    prompt: "a round stepping stone"
+    difficulty: easy
+    expected: {watertight: true, max_tris: 3000, has_uvs: true}
+    tags: [organic, stone]
+
+  # --- medium ---
+  - id: prop-011
+    prompt: "a worn wooden barrel with metal bands"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 15000, has_uvs: true}
+    tags: [organic, worn, game-ready]
+
+  - id: prop-012
+    prompt: "a leather-bound book with gold lettering on the cover"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 10000, has_uvs: true}
+    tags: [organic, detail]
+
+  - id: prop-013
+    prompt: "a medieval iron sword with a crossguard"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 12000, has_uvs: true}
+    tags: [weapon, metal]
+
+  - id: prop-014
+    prompt: "a lantern with a glass panel and metal frame, unlit"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 15000, has_uvs: true}
+    tags: [detail, metal, glass]
+
+  - id: prop-015
+    prompt: "a backpack with multiple pockets and buckles"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 20000, has_uvs: true}
+    tags: [organic, wearable]
+
+  - id: prop-016
+    prompt: "a wooden treasure chest with metal hinges and lock"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 18000, has_uvs: true}
+    tags: [furniture, wood, metal]
+
+  - id: prop-017
+    prompt: "a rusty oil drum with dents"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 10000, has_uvs: true}
+    tags: [worn, metal, industrial]
+
+  - id: prop-018
+    prompt: "a sci-fi pistol with a glowing energy cell"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 20000, has_uvs: true}
+    tags: [weapon, scifi]
+
+  - id: prop-019
+    prompt: "a ceramic vase with painted floral patterns"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 10000, has_uvs: true}
+    tags: [organic, detail, ceramic]
+
+  - id: prop-020
+    prompt: "a wooden shield with iron rim and a central boss"
+    difficulty: medium
+    expected: {watertight: true, max_tris: 12000, has_uvs: true}
+    tags: [weapon, wood, metal]
+
+  # --- hard ---
+  - id: prop-021
+    prompt: "a steampunk pocket watch open to show gears and clock face"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 30000, has_uvs: true}
+    tags: [detail, metal, mechanical]
+
+  - id: prop-022
+    prompt: "a wicker basket with a woven texture and rope handle"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 25000, has_uvs: true}
+    tags: [organic, woven, detail]
+
+  - id: prop-023
+    prompt: "a broken stone pillar with moss and cracks"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 20000, has_uvs: true}
+    tags: [environment, organic, worn]
+
+  - id: prop-024
+    prompt: "a glass potion bottle with a cork stopper and glowing liquid inside"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 15000, has_uvs: true}
+    tags: [transparent, detail, fantasy]
+
+  - id: prop-025
+    prompt: "a military field radio from the 1940s with dials and antenna"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 25000, has_uvs: true}
+    tags: [detail, mechanical, historical]
+
+  - id: prop-026
+    prompt: "a tree stump with visible wood grain, roots, and mushrooms growing on it"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 30000, has_uvs: true}
+    tags: [organic, environment, detail]
+
+  - id: prop-027
+    prompt: "a wooden ship's wheel with brass fittings and rope wrapping on the handles"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 20000, has_uvs: true}
+    tags: [nautical, wood, metal, detail]
+
+  - id: prop-028
+    prompt: "a crumbling brick wall section with exposed mortar and plants growing through cracks"
+    difficulty: hard
+    expected: {watertight: false, max_tris: 25000, has_uvs: true}
+    tags: [environment, organic, worn]
+
+  - id: prop-029
+    prompt: "a dragon skull resting on a stone pedestal"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 35000, has_uvs: true}
+    tags: [organic, fantasy, detail]
+
+  - id: prop-030
+    prompt: "a Victorian street lamp post with ornate iron scrollwork and a glass globe"
+    difficulty: hard
+    expected: {watertight: true, max_tris: 25000, has_uvs: true}
+    tags: [environment, metal, detail, historical]
