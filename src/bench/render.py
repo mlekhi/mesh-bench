@@ -28,9 +28,10 @@ def render_views(file_path: str, out_dir: str, resolution: tuple[int, int] = (51
             target = np.zeros(3)
             up = np.array([0, 0, 1], dtype=float)
             scene.camera_transform = trimesh.scene.cameras.look_at(
-                points=np.array([target]),
+                eye=eye_pt,
+                target=target,
+                up=up,
                 fov=scene.camera.fov,
-                distance=np.linalg.norm(eye_pt),
             )
             png = scene.save_image(resolution=resolution, visible=True)
             if png:
