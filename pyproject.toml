@@ -7,8 +7,14 @@ dependencies = [
   "typer",
   "anthropic",
   "pyyaml",
-  "pytest",
 ]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [project.scripts]
 bench = "bench.cli:app"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

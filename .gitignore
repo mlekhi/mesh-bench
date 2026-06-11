@@ -4,3 +4,10 @@ __pycache__/
 .env
 *.egg-info/
 dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.DS_Store
+.mypy_cache/
