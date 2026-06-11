@@ -1,4 +1,4 @@
-# 3d-benchmark
+# mesh-bench
 
 an eval tool for ai-generated 3d models. score meshes on geometry and semantic quality against a versioned prompt dataset.
 

@@ -1,5 +1,5 @@
 [project]
-name = "3d-benchmark"
+name = "mesh-bench"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
